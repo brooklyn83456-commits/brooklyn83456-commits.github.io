@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Noah Kendyl Santos | Digital Portfolio — Design. Develop. Innovate.</title>
+<meta name="description" content="Portfolio of Noah Kendyl Santos — Bronx-based BCC A.A.S. Digital Design student building into software engineering, computer science, cybersecurity, networking, robotics, and AI. Coursework and honestly labeled learning projects.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Archivo+Black&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#081527;
+    --navy-2:#0d2138;
+    --navy-3:#12293f;
+    --sky:#3ec1f3;
+    --sky-dim:rgba(62,193,243,.14);
+    --ink:#eaf4fb;
+    --ink-dim:#a9c3d6;
+    --line:rgba(62,193,243,.25);
+    --card:#0c1e33;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{background:var(--navy);color:var(--ink);font-family:'Archivo',sans-serif;line-height:1.6;font-size:17px}
+  a{color:var(--sky);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .mono{font-family:'Space Mono',monospace}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+  header.site{position:sticky;top:0;z-index:50;background:rgba(8,21,39,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0;gap:16px;flex-wrap:wrap}
+  .brand{font-family:'Archivo Black',sans-serif;font-size:1.05rem;letter-spacing:.02em;color:var(--ink)}
+  .brand span{color:var(--sky)}
+  .nav nav{display:flex;gap:20px;flex-wrap:wrap}
+  .nav nav a{color:var(--ink-dim);font-size:.92rem;font-weight:600}
+  .nav nav a:hover{color:var(--sky);text-decoration:none}
+  .hero{padding:84px 0 56px;border-bottom:1px solid var(--line);background:radial-gradient(900px 420px at 85% -10%,rgba(62,193,243,.16),transparent 60%),var(--navy)}
+  .kicker{font-family:'Space Mono',monospace;color:var(--sky);font-size:.85rem;letter-spacing:.18em;text-transform:uppercase;margin-bottom:18px}
+  h1{font-family:'Archivo Black',sans-serif;font-size:clamp(2.4rem,6vw,4.2rem);line-height:1.05;margin-bottom:8px}
+  h1 .dot{color:var(--sky)}
+  .hero .name{font-family:'Space Mono',monospace;color:var(--ink-dim);margin-bottom:22px}
+  .hero p.lede{max-width:720px;font-size:1.13rem;color:var(--ink)}
+  .hero p.lede strong{color:var(--sky);font-weight:700}
+  .cta-row{display:flex;gap:14px;margin-top:30px;flex-wrap:wrap}
+  .btn{display:inline-block;padding:12px 22px;border:1px solid var(--sky);border-radius:6px;font-weight:700;color:var(--navy);background:var(--sky)}
+  .btn:hover{text-decoration:none;background:#63cff7}
+  .btn.ghost{background:transparent;color:var(--sky)}
+  .btn.ghost:hover{background:var(--sky-dim)}
+  .ticker{border-bottom:1px solid var(--line);padding:12px 0;font-family:'Space Mono',monospace;font-size:.85rem;color:var(--ink-dim);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .ticker b{color:var(--sky);font-weight:400;padding:0 10px}
+  section{padding:64px 0;border-bottom:1px solid var(--line)}
+  .sec-head{display:flex;align-items:baseline;gap:16px;margin-bottom:28px}
+  .sec-num{font-family:'Space Mono',monospace;color:var(--sky);font-size:.95rem}
+  h2{font-family:'Archivo Black',sans-serif;font-size:clamp(1.6rem,3.5vw,2.3rem);line-height:1.15}
+  .sec-sub{color:var(--ink-dim);max-width:720px;margin:-14px 0 30px}
+  h3{font-size:1.12rem;font-weight:700;margin-bottom:6px}
+  p{margin-bottom:14px}
+  .dim{color:var(--ink-dim)}
+  .grid{display:grid;gap:18px}
+  .grid.two{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+  .grid.three{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:22px}
+  .card:hover{border-color:var(--sky)}
+  .tag{display:inline-block;font-family:'Space Mono',monospace;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--sky);background:var(--sky-dim);border:1px solid var(--line);border-radius:999px;padding:3px 10px;margin-bottom:12px}
+  .tag.plain{color:var(--ink-dim);background:transparent}
+  .facts{list-style:none}
+  .facts li{padding:9px 0;border-bottom:1px dashed rgba(62,193,243,.18);color:var(--ink)}
+  .facts li:last-child{border-bottom:none}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+  .chip{font-family:'Space Mono',monospace;font-size:.8rem;border:1px solid var(--line);border-radius:999px;padding:4px 12px;color:var(--ink)}
+  .status{font-family:'Space Mono',monospace;font-size:.8rem;color:var(--sky)}
+  .proof{font-size:.92rem;color:var(--ink-dim)}
+  .proof b{color:var(--ink);font-weight:600}
+  .price{font-family:'Archivo Black',sans-serif;font-size:1.5rem;color:var(--sky)}
+  .steps{counter-reset:step;list-style:none}
+  .steps li{position:relative;padding:0 0 18px 52px}
+  .steps li::before{counter-increment:step;content:counter(step);position:absolute;left:0;top:0;width:34px;height:34px;border:1px solid var(--sky);border-radius:50%;color:var(--sky);font-family:'Space Mono',monospace;display:flex;align-items:center;justify-content:center}
+  .cred{border-left:3px solid var(--sky);background:var(--card);padding:20px 22px;border-radius:0 10px 10px 0}
+  footer.site{padding:48px 0 60px}
+  .foot-grid{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+  .small{font-size:.88rem;color:var(--ink-dim)}
+  @media (max-width:640px){.hero{padding:56px 0 40px}section{padding:44px 0}}
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <div class="brand">NOAH KENDYL SANTOS <span>|</span> DIGITAL PORTFOLIO</div>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#fields">Fields</a>
+      <a href="#projects">Projects</a>
+      <a href="#showing-my-work">Showing My Work</a>
+      <a href="#services">Services</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <div class="kicker">Systems · Networks · Code · Robotics · AI</div>
+    <h1>Design<span class="dot">.</span> Develop<span class="dot">.</span> Innovate<span class="dot">.</span></h1>
+    <div class="name">Noah Kendyl Santos — Bronx, New York</div>
+    <p class="lede">A technology-and-AI portfolio — built by a student who lives in the systems world. I'm a <strong>technology-and-AI person</strong> through and through — the kind who takes systems apart to see how they think. Bronx-based BCC student in the A.A.S. Digital Design program, building my way into <strong>software engineering, computer science, cybersecurity, networking, robotics, and AI</strong> one hands-on project at a time — plus the design skills from my degree, and a racing game prototype among the projects below.</p>
+    <div class="cta-row">
+      <a class="btn" href="#projects">See my work ↓</a>
+      <a class="btn ghost" href="#services">Freelance services &amp; rates</a>
+    </div>
+  </div>
+</div>
+
+<div class="ticker wrap" aria-hidden="true">Software Engineering <b>✦</b> Artificial Intelligence <b>✦</b> Robotics <b>✦</b> Cybersecurity <b>✦</b> Networking <b>✦</b> Computer Science <b>✦</b> Game Production <b>✦</b> Logo Design <b>✦</b> Brand Visuals <b>✦</b> UI Design <b>✦</b> Pixel Art</div>
+
+<section id="facts">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">—</span><h2>Quick facts</h2></div>
+    <div class="grid two">
+      <ul class="facts card">
+        <li>A.A.S. Digital Design student — Bronx Community College (CUNY)</li>
+        <li>CUNY ASAP student · CUNY BMI (Black Male Initiative)</li>
+        <li>Deep into systems, networks, code, robotics &amp; AI</li>
+        <li>Learning software engineering, computer science &amp; cybersecurity</li>
+        <li>Also a graphic designer — learning Adobe Illustrator &amp; Figma</li>
+      </ul>
+      <ul class="facts card">
+        <li>Vice President, BCC Gaming Club</li>
+        <li>Certificate of Achievement — Out in Tech Launch Lab, Founding Cohort 2026</li>
+        <li>Based in the Bronx, New York</li>
+        <li>English — fluent · Spanish — spoken · Italian &amp; Creole — learning</li>
+        <li>Every project on this page is labeled coursework, practice, or concept — exactly as it is</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">01</span><h2>About</h2></div>
+    <p class="sec-sub">Systems thinker, club VP, and student — based in the Bronx, working by message.</p>
+    <p>I'm a technology-and-AI student in New York — a geek in the best sense: the kind of person who wants to know how every system works, from the network in my own home to the control loop steering a robot. I'm in the A.A.S. Digital Design program at Bronx Community College, and my real world is systems, networks, code, robotics, and AI. Everything on this page is coursework or learning projects — that's exactly where I am, and I'd rather show it straight.</p>
+    <p>I'm a beginner, not a seasoned pro yet, and I won't pretend to be. What I do bring: deep curiosity, clear communication by message, honest timelines, and real effort on every piece. If a job needs more than I can do right now, I'll tell you up front instead of guessing my way through it.</p>
+    <p>Technology is the direction. I'm studying software engineering, computer science, cybersecurity, and networking, and going deeper into robotics and AI — how machines sense, decide, and learn. Digital game production ties all of it together for me: art, code, systems, and playtesting in one playable thing. As Vice President of the BCC Gaming Club, games aren't a side hobby — they're where my design and coding meet. Design is still my degree, and I'm open to small freelance design jobs in it — logos, social media graphics, and brand visuals, built in Adobe Illustrator and Figma. The rule for this page stays simple: every field I'm learning gets its own real portfolio piece, built by me and labeled for exactly what it is. Beginner work, shown honestly, beats a long list of skills I can't stand behind.</p>
+
+    <div class="grid two" style="margin-top:30px">
+      <div class="card">
+        <h3>Tools &amp; skills I'm building</h3>
+        <div class="chips">
+          <span class="chip">HTML · CSS · JavaScript</span>
+          <span class="chip">Networking &amp; Systems</span>
+          <span class="chip">Robotics &amp; Control Loops</span>
+          <span class="chip">AI Fundamentals</span>
+          <span class="chip">Adobe Illustrator</span>
+          <span class="chip">Figma</span>
+          <span class="chip">Game Design &amp; Production</span>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Languages</h3>
+        <p class="dim" style="margin:0">English — fluent<br>Spanish — spoken only<br>Italian — learning<br>Creole — learning</p>
+      </div>
+    </div>
+
+    <h3 style="margin:38px 0 14px">Work Experience</h3>
+    <div class="grid two">
+      <div class="card">
+        <span class="tag">Work-study</span>
+        <h3>Student Aide — Financial Aid Department</h3>
+        <p class="dim" style="margin:0">Bronx Community College. Office support work as a student aide, through the work-study program.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Work-study</span>
+        <h3>Student Aide — Office of Student Diversity Initiatives</h3>
+        <p class="dim" style="margin:0">Bronx Community College. Work-study placement with the Office of Student Diversity Initiatives.</p>
+      </div>
+    </div>
+
+    <h3 style="margin:38px 0 14px">Credentials</h3>
+    <div class="cred">
+      <span class="tag">Certificate of Achievement</span>
+      <h3>Out in Tech — Launch Lab, Founding Cohort 2026</h3>
+      <p class="dim" style="margin:0">Awarded for participating in the Out in Tech Launch Lab pilot and contributing to the development of its community-design methodology and toolkit. Issued August 28, 2026.</p>
+    </div>
+
+    <h3 style="margin:38px 0 14px">Leadership, Programs &amp; Service</h3>
+    <div class="grid three">
+      <div class="card">
+        <span class="tag">Leadership</span>
+        <h3>Vice President — Gaming Club</h3>
+        <p class="dim" style="margin:0">Bronx Community College. Helping run the club, its events, and its visuals. My only officer role.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Program</span>
+        <h3>CUNY ASAP</h3>
+        <p class="dim" style="margin:0">ASAP student at Bronx Community College. Advisor: Anyikem Asong.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Program</span>
+        <h3>CUNY BMI (Black Male Initiative)</h3>
+        <p class="dim" style="margin:0">Member at Bronx Community College.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Advocacy</span>
+        <h3>NYPIRG</h3>
+        <p class="dim" style="margin:0">Involved with the student advocacy chapter at BCC — campus and community campaigns.</p>
+      </div>
+      <div class="card">
+        <span class="tag plain">Past role</span>
+        <h3>Senator — Student Government (past)</h3>
+        <p class="dim" style="margin:0">Bronx Community College. A past role, not a current one.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Member</span>
+        <h3>Clubs — Member</h3>
+        <p class="dim" style="margin:0">Hip Hop Club · Geek Squad · Biology Business Club · Digital Media/Film Club · Criminal Justice Club — Bronx Community College. Membership only.</p>
+      </div>
+      <div class="card">
+        <span class="tag plain">Past — high school</span>
+        <h3>STEP (past — high school)</h3>
+        <p class="dim" style="margin:0">The high-school program hosted at Lehman and Monroe, attended during high school. My research focus there: climate change, medical research, and environmental research.</p>
+      </div>
+      <div class="card">
+        <span class="tag plain">Past — high school</span>
+        <h3>Saturday Academy (past — high school)</h3>
+        <p class="dim" style="margin:0">A high-school program at Lehman College, attended during high school — not college enrollment.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="fields">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">02</span><h2>Every field I'm learning</h2></div>
+    <p class="sec-sub">One portfolio for every direction — technology and systems fields first. Each field points to the real project that proves it, and says plainly how far along I am.</p>
+    <div class="grid three">
+      <div class="card"><span class="tag">AI</span><h3>Artificial Intelligence</h3><p class="dim">How machines turn pictures into numbers and numbers into decisions — features, rules, and why a system should be able to explain its guess.</p><p class="proof">Proof: <b>DrawGuess — How Machines Read Drawings</b><br><span class="status">Status: beginner — first AI project, built while learning</span></p></div>
+      <div class="card"><span class="tag">Robotics</span><h3>Robotics</h3><p class="dim">How a machine senses the world and steers itself — three light sensors, one simple rule, and a feedback loop that corrects dozens of times a second.</p><p class="proof">Proof: <b>Line-Follower Robot Lab</b><br><span class="status">Status: beginner — first robotics project, built while learning</span></p></div>
+      <div class="card"><span class="tag">Code</span><h3>Software Engineering</h3><p class="dim">Building small, working web apps with HTML, CSS, and JavaScript. I'm a beginner and I love coding — so I learn by shipping practice builds.</p><p class="proof">Proof: <b>HoopLog — Basketball Shooting Tracker</b><br><span class="status">Status: beginner, building</span></p></div>
+      <div class="card"><span class="tag">Foundations</span><h3>Computer Science</h3><p class="dim">The foundations under the code: how data is stored and sorted, how addresses and logic work. Practiced inside my builds, not just read about.</p><p class="proof">Proof: <b>HoopLog</b> logic + <b>NetScope</b> planning<br><span class="status">Status: beginner</span></p></div>
+      <div class="card"><span class="tag">Security</span><h3>Cybersecurity</h3><p class="dim">Keeping accounts and devices safe — strong passwords, two-factor sign-in, updates, and spotting scams.</p><p class="proof">Proof: <b>SecureStart — Beginner Account-Security Checklist</b><br><span class="status">Status: beginner, first project done</span></p></div>
+      <div class="card"><span class="tag">Networks</span><h3>Networking</h3><p class="dim">How devices actually talk to each other — routers, Wi-Fi, and IP addresses — mapped out on a real home setup: two phones, a laptop, and cloud gaming.</p><p class="proof">Proof: <b>NetScope — Home Network Map</b><br><span class="status">Status: beginner, first project done</span></p></div>
+      <div class="card"><span class="tag">Degree major</span><h3>Graphic Design</h3><p class="dim">Part of my BCC A.A.S. Digital Design program — and the kind of work I'm open to for small freelance jobs: logos, social graphics, and brand visuals.</p><p class="proof">Proof: <b>Pixel Art &amp; Mandala Series</b><br><span class="status">Status: in class now</span></p></div>
+      <div class="card"><span class="tag">UX / UI</span><h3>UX/UI Design</h3><p class="dim">How digital products are researched, structured, and made easy to use — learned in UI class and Google coursework.</p><p class="proof">Proof: <b>Rover Website Redesign</b> + <b>FocusFlow</b><br><span class="status">Status: coursework in progress</span></p></div>
+      <div class="card"><span class="tag">Drafting</span><h3>Architectural Drafting / Technical Drawing</h3><p class="dim">Reading and drawing spaces to scale — floor plans, zones, and dimensions. Started with a conceptual blueprint for a motorsports facility I designed and art-directed.</p><p class="proof">Proof: <b>Apex Drift Lab</b> (concept)<br><span class="status">Status: beginner — first conceptual drafting project</span></p></div>
+      <div class="card"><span class="tag">Simulation</span><h3>Simulation</h3><p class="dim">Modeling how things move and behave, in code — starting with how a car slides: a simplified traction model I can steer, slide, and score.</p><p class="proof">Proof: <b>Drift Physics Playground</b><br><span class="status">Status: beginner — first simulation project</span></p></div>
+      <div class="card"><span class="tag">Music Tech</span><h3>Digital Music / Music Technology</h3><p class="dim">Making sound with code — synthesizing drums and bass live in the browser instead of playing samples, while learning the Web Audio API.</p><p class="proof">Proof: <b>Loop Lab — Browser Beat Studio</b><br><span class="status">Status: beginner — first music technology project</span></p></div>
+      <div class="card"><span class="tag">Esports</span><h3>Esports Technology</h3><p class="dim">The tools that make gaming events run — brackets, seeding, and results that update themselves, built for Gaming Club event nights.</p><p class="proof">Proof: <b>BracketForge — Esports Bracket Manager</b><br><span class="status">Status: beginner — first esports technology project</span></p></div>
+      <div class="card"><span class="tag">Playable</span><h3>Digital Game Production</h3><p class="dim">The full pipeline for making a game — design document, pixel art, level design, a playable JavaScript prototype, controller support, sound &amp; HUD planning, and playtesting. Where my design, coding, and Gaming Club leadership meet.</p><p class="proof">Proof: <b>Pixel Grand Prix — 2D Browser Racing Game</b><br><span class="status">Status: beginner, first playable build</span></p></div>
+      <div class="card"><span class="tag">Film</span><h3>Virtual Production / Film</h3><p class="dim">Planning shots the way real productions do — scene, framing, camera move, duration — including virtual sets built for LED volumes.</p><p class="proof">Proof: <b>ShotBoard Studio — Virtual Production Shot Planner</b><br><span class="status">Status: beginner — first virtual production project</span></p></div>
+      <div class="card"><span class="tag">Automotive</span><h3>Automotive Engineering</h3><p class="dim">The setup thinking behind a drift car — tire pressure, camber, toe, differential lock and springs, and how every choice trades grip against control.</p><p class="proof">Proof: <b>Drift Setup Lab — Car Setup Simulator</b><br><span class="status">Status: beginner — first automotive engineering project</span></p></div>
+      <div class="card"><span class="tag">Science</span><h3>Science / Physics Simulation</h3><p class="dim">Real physics you can play with — Newton's gravity, orbits, and the sideways speed that keeps a satellite falling around a planet instead of into it.</p><p class="proof">Proof: <b>Orbit Lab — Gravity &amp; Orbits Playground</b><br><span class="status">Status: beginner — first science simulation project</span></p></div>
+      <div class="card"><span class="tag">Animation</span><h3>Animation</h3><p class="dim">Drawing in time — frames, timing, and spacing, the frame-by-frame principle behind classic cartoons and pixel-art games.</p><p class="proof">Proof: <b>Pixel Motion Studio — Frame Animation Lab</b><br><span class="status">Status: beginner — first animation project</span></p></div>
+      <div class="card"><span class="tag">Engineering</span><h3>Engineering / STEAM</h3><p class="dim">How structures carry load — and why shape decides what survives. A bridge load simulator labeled clearly as a simplified teaching model, not engineering data.</p><p class="proof">Proof: <b>Bridge Load Lab</b><br><span class="status">Status: beginner — first engineering project</span></p></div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">03</span><h2>Projects</h2></div>
+    <p class="sec-sub">These are learning projects: self-directed practice builds for every tech field I'm learning — systems, networks, code, robotics, and AI — plus coursework from my BCC design classes, each one labeled honestly, with where it stands. This page shows a selection; the collection keeps growing.</p>
+    <p><strong>Legit &amp; honest — no fake projects.</strong> Everything below is real work I can stand behind: BCC coursework, a practice build I made on my own time, or a concept case study clearly labeled as a concept. Nothing here is invented client work, a paid job I didn't do, or a finished product that doesn't exist.</p>
+    <div class="grid three" style="margin-top:26px">
+      <div class="card"><span class="tag">Coursework</span><h3>Rover Website Redesign</h3><p class="dim">User Interface Design class — Bronx Community College. A research-driven redesign of Rover, the pet care platform — rethinking how the site works and looks, with the new interface built in Figma.</p><p class="status">Status: class coursework redesign exercise — research complete, wireframes in progress. Not work for Rover and not affiliated with Rover.</p></div>
+      <div class="card"><span class="tag">Coursework</span><h3>Pixel Art &amp; Mandala Series</h3><p class="dim">Design coursework from my BCC Digital Design classes — pixel art and mandala work built piece by piece in class.</p><p class="status">Status: in class now.</p></div>
+      <div class="card"><span class="tag">Practice build</span><h3>HoopLog — Basketball Shooting Tracker</h3><p class="dim">A shooting tracker for my own basketball training — log shots, see the percentages, and watch the work add up.</p><p class="status">Status: beginner, building.</p></div>
+      <div class="card"><span class="tag">Practice build</span><h3>FocusFlow — Homework Planner for Students with ADHD</h3><p class="dim">A homework planner designed for students with ADHD — small steps, clear next actions, nothing buried.</p><p class="status">Status: coursework in progress.</p></div>
+      <div class="card"><span class="tag">Practice build</span><h3>SecureStart — Beginner Account-Security Checklist</h3><p class="dim">A checklist anyone can follow to lock down their accounts — strong passwords, two-factor sign-in, updates, and scam spotting.</p><p class="status">Status: beginner, first project done.</p></div>
+      <div class="card"><span class="tag">Practice build</span><h3>NetScope — Home Network Map</h3><p class="dim">A labeled map of a real home network — the router at the center, with a laptop, two phones, and cloud gaming connected to it — showing how data moves between devices and out to the internet.</p><p class="status">Status: beginner, first project done.</p></div>
+      <div class="card"><span class="tag">Practice build</span><h3>Line-Follower Robot Lab — Robotics Control Simulator</h3><p class="dim">A line-follower simulator you can run and tune — three light sensors, one simple rule, and a feedback loop that corrects dozens of times a second.</p><p class="status">Status: beginner — first robotics project, built while learning.</p></div>
+      <div class="card"><span class="tag">Practice build</span><h3>DrawGuess — How Machines Read Drawings</h3><p class="dim">A drawing-guessing demo that shows its working — labeled honestly as rule-based, not a trained model.</p><p class="status">Status: beginner — first AI project, built while learning.</p></div>
+      <div class="card"><span class="tag">Practice build</span><h3>Pixel Grand Prix — 2D Browser Racing Game</h3><p class="dim">My first playable game build — design document, pixel art, track design, a JavaScript prototype with controller support, and playtesting, all in one pipeline.</p><p class="status">Status: beginner, first playable build.</p></div>
+      <div class="card"><span class="tag">Practice build</span><h3>Loop Lab — Browser Beat Studio</h3><p class="dim">A working 16-step beat studio that synthesizes drums and bass live in the browser with the Web Audio API — no samples.</p><p class="status">Status: beginner — first music technology project.</p></div>
+      <div class="card"><span class="tag">Practice build</span><h3>BracketForge — Esports Bracket Manager</h3><p class="dim">A working single-elimination bracket manager — seeding and results that update themselves — built for Gaming Club event nights.</p><p class="status">Status: beginner — first esports technology project.</p></div>
+      <div class="card"><span class="tag">Practice build</span><h3>Phish Spotter — Spot the Scam Trainer</h3><p class="dim">A beginner cybersecurity awareness trainer that runs entirely in the browser — ten scored scenarios that teach spotting scam emails and texts.</p><p class="status">Status: working beginner training tool. Personal practice project — not client work.</p></div>
+      <div class="card"><span class="tag">Practice build</span><h3>Packet Path — How Your Data Travels</h3><p class="dim">A networking learning project that traces how data hops from a device out to the internet, with realistic example hop times.</p><p class="status">Status: working learning project. Personal practice project — not client work.</p></div>
+      <div class="card"><span class="tag">Practice build</span><h3>Subnet Trainer — Subnetting Practice Quiz</h3><p class="dim">A subnetting practice tool for networking study, built on the CIDR rules in RFC 4632.</p><p class="status">Status: working learning project, built for networking study.</p></div>
+      <div class="card"><span class="tag">Practice build</span><h3>Wi-Fi Fix Guide — Interactive Troubleshooter</h3><p class="dim">Wi-Fi down? Answer plain questions about what you're seeing, and the guide walks you to the fix.</p><p class="status">Status: working learning project. Personal practice project — not client work.</p></div>
+      <div class="card"><span class="tag">Practice build</span><h3>Account Armor — Account Security Checklist</h3><p class="dim">A personal account-security checklist in plain language — twenty habits that keep accounts safe.</p><p class="status">Status: working learning project. Personal practice project — not client work.</p></div>
+      <div class="card"><span class="tag">Practice build</span><h3>SOC Dashboard — Security Operations Center</h3><p class="dim">A security operations center dashboard demonstration — a working browser build showing how alerts and incidents get tracked.</p><p class="status">Status: completed learning project — runs entirely in the browser.</p></div>
+      <div class="card"><span class="tag">Practice build</span><h3>ClubBase — Database Lab</h3><p class="dim">A database lab for club data — members, events, and records organized the way a real club tool would need them.</p><p class="status">Status: completed learning project — runs entirely in the browser.</p></div>
+      <div class="card"><span class="tag">Practice build</span><h3>Python Automation Toolkit</h3><p class="dim">A set of small automation tools — the kind of scripts that turn repetitive computer chores into one click.</p><p class="status">Status: completed learning project.</p></div>
+      <div class="card"><span class="tag">Concept</span><h3>Apex Drift Lab — Conceptual Motorsports Facility</h3><p class="dim">A conceptual blueprint and phased rollout plan for a motorsports facility I designed and art-directed — drawing sheet, engineering specs, and opening stages.</p><p class="status">Status: concept case study — a design exercise, not a built facility.</p></div>
+      <div class="card"><span class="tag">Concept</span><h3>Room Layout Planner — Furniture Layout Sketch Tool</h3><p class="dim">A furniture layout sketch tool for planning a room to scale — a simplified learning sketch, conceptual only, not for construction.</p><p class="status">Status: working learning project — conceptual.</p></div>
+      <div class="card"><span class="tag">Practice build</span><h3>Chord Progression Builder — Songwriting Chord Tool</h3><p class="dim">Pick a key and a well-known progression pattern, and the builder shows the chords in that key and the notes inside each one — then plays the progression as a loop with WebAudio.</p><p class="status">Status: working learning project for songwriting practice. Chord math verified in tests; audio playback is standard WebAudio code.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="showing-my-work">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">04</span><h2>Showing My Work</h2></div>
+    <p class="sec-sub">The resources behind the work are part of the portfolio — here is how these projects were actually made.</p>
+    <p><strong>How I work:</strong> I direct the work. I decide what gets built and what it's for. I work with an AI assistant the way a manager works with a team — and I'm learning the skills behind it in my courses. These are <strong>learning projects</strong>, built with AI assistance under my direction, and they say so right on them. Nothing is hidden. The projects themselves are real: they open, they run, they were tested. Some projects practice with made-up scenarios — a pretend client for a design week, example numbers for a calculator — and those are labeled as practice or simulated on the projects themselves, like drills before a game.</p>
+    <h3 style="margin:26px 0 16px">Every project goes through the same five steps</h3>
+    <ol class="steps">
+      <li><strong>Pick the topic.</strong> It comes from my fields and my programs — design, coding, cybersecurity, gaming, technology, AI, and my clubs and programs at Bronx Community College.</li>
+      <li><strong>Check it does not already exist.</strong> Every new project is checked against all the ones before it, so nothing is a copy.</li>
+      <li><strong>Build it.</strong> Each project is one web page written in HTML, CSS, and JavaScript — the same languages real websites use.</li>
+      <li><strong>Test it.</strong> A computer opens the page and runs automated checks to prove it works. If a check fails, it gets fixed and tested again.</li>
+      <li><strong>Write the record.</strong> Every project has a written record: what it is, how it was made, and the resources used to make it.</li>
+    </ol>
+    <div class="grid two" style="margin-top:10px">
+      <div class="card">
+        <h3>The languages — used for every project</h3>
+        <p class="dim" style="margin:0"><strong style="color:var(--ink)">HTML</strong> — the words and structure on the page.<br><strong style="color:var(--ink)">CSS</strong> — how the page looks: colors, layout, spacing.<br><strong style="color:var(--ink)">JavaScript</strong> — the working parts: buttons, counters, checks, and answers.<br>All three are open web standards. Free; no account needed.</p>
+      </div>
+      <div class="card">
+        <h3>The build-and-test toolkit</h3>
+        <p class="dim" style="margin:0"><strong style="color:var(--ink)">Node.js</strong> — checks each project's code for errors and runs the automated logic tests.<br><strong style="color:var(--ink)">Puppeteer</strong> — drives a test browser automatically to open each project and take its screenshots.<br><strong style="color:var(--ink)">Google Chrome (headless)</strong> — the browser the tests run in.<br><strong style="color:var(--ink)">My own earlier project files</strong> — read as the starting pattern for similar new ones.<br>All free; no account needed.</p>
+      </div>
+    </div>
+    <div class="card" style="margin-top:18px">
+      <h3>References and standards the records name</h3>
+      <p class="dim"><strong style="color:var(--ink)">MDN Web Docs</strong> (developer.mozilla.org) — the standard reference for how web code works, named across the project records. Free to read; no account needed.</p>
+      <p class="dim" style="margin:0">Published standards, formulas, and scales named in the records: <strong style="color:var(--ink)">RFC 4632</strong> (CIDR subnetting, behind the Subnet Trainer) · <strong style="color:var(--ink)">RFC 9110</strong> (HTTP, behind the API Playground) · <strong style="color:var(--ink)">RFC 1918</strong> (private IP ranges NetScope uses) · <strong style="color:var(--ink)">RFC 6455</strong> (WebSocket protocol) · <strong style="color:var(--ink)">WCAG 2</strong> accessibility guidelines · the NOAA / National Weather Service wind chill and heat index formulas · the WHO global solar UV index scale · the US EPA Air Quality Index breakpoints · the Magnus dew point formula · the standard engagement-rate formula. All free public documents. Most projects name no outside reference at all — their records say plainly that the content rests on general knowledge applied to fictional practice data, and a few weather-reader projects state that their numbered bands are the project's own practice scale, not an official standard. They are labeled that way on purpose.</p>
+    </div>
+    <p style="margin-top:22px">Three honest sentences I can say to any professional about any project here: <em>"This is a learning project — I directed it, and it was built with an AI assistant's help, the way a manager works with a team."</em> · <em>"I can explain what it does and how it was made — every project has a written record, and it passed automated tests."</em> · <em>"I'm studying the skills behind it in my courses, so each project is practice for the real thing."</em> Where a score appears anywhere in my wider portfolio collection, it comes from an internal practice rubric — not an official college grade or scale.</p>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">05</span><h2>Services</h2></div>
+    <p class="sec-sub">Small design jobs for clubs, creators, and classmates while I build experience. Student rates — every job confirmed by message first.</p>
+    <div class="grid three">
+      <div class="card">
+        <span class="tag">For feeds &amp; profiles</span>
+        <h3>Social Media Post Set</h3>
+        <div class="price">$75</div>
+        <p class="dim">Starter rate<br>5 graphics, sized for Instagram &amp; TikTok<br>Matched to your brand colors &amp; fonts<br>Files ready to post — no resizing needed</p>
+      </div>
+      <div class="card">
+        <span class="tag">Start your brand</span>
+        <h3>Logo Starter</h3>
+        <div class="price">$120</div>
+        <p class="dim">Starter rate<br>2 logo concepts to choose from<br>1 round of revisions on your pick<br>Final files for print &amp; web</p>
+      </div>
+      <div class="card">
+        <span class="tag">Events &amp; clubs</span>
+        <h3>Event or Club Flyer / Poster</h3>
+        <div class="price">$60</div>
+        <p class="dim">Starter rate<br>One bold design that reads at a glance<br>Sized for posting and for print<br>Great for club events, shows &amp; game nights</p>
+      </div>
+    </div>
+    <p style="margin-top:22px">Not sure your job fits one of these? <a href="#contact">Message me first</a> — I'll quote it before any work starts, and if it's more than I can handle yet, I'll tell you that too. No surprises. These are real starter offers for small jobs I'm available to take on now — not a list of past paid clients, and this page shows no fake reviews or testimonials.</p>
+  </div>
+</section>
+
+<section id="education">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">06</span><h2>Education</h2></div>
+    <p class="sec-sub">What's done, what's in progress — stated straight.</p>
+    <div class="grid three">
+      <div class="card">
+        <span class="tag">In progress</span>
+        <h3>A.A.S. — Digital Design</h3>
+        <p class="dim" style="margin:0">Associate in Applied Science · Bronx Community College (CUNY) · Bronx, NY. Studio coursework in Digital Illustration and User Interface Design — the Rover redesign and the Pixel Art &amp; Mandala series on this page come straight from those classes — alongside the self-directed technology, robotics, and AI learning projects that fill the rest of this portfolio.</p>
+      </div>
+      <div class="card">
+        <span class="tag">In progress — not completed</span>
+        <h3>Google Certificate Coursework</h3>
+        <p class="dim" style="margin:0">Google professional certificate programs · Online. Currently working through Google UX Design coursework online alongside the degree. No Google certificate is claimed as completed on this page — it's in progress, and I'll update this section only when it's actually finished.</p>
+      </div>
+      <div class="card">
+        <span class="tag plain">High school</span>
+        <h3>Celia Cruz Bronx High School of Music</h3>
+        <p class="dim" style="margin:0">High school · Bronx, NY. Throughout my whole high school experience, I did college-level work at the same time — through the high-school programs hosted at Lehman and Monroe (STEP and Saturday Academy at Lehman College). In STEP, I focused on climate change, medical research, and environmental research. Stated exactly as it was: high-school programs with college-level work — not college enrollment, and not a degree.</p>
+      </div>
+    </div>
+    <p style="margin-top:24px"><strong>Where this is heading:</strong> straight into the technology world. My target careers are <strong>software engineering</strong> and <strong>cybersecurity / networking</strong>, with <strong>robotics and AI</strong> as the fields I'm growing into next — built on the A.A.S. Digital Design degree I'm earning now. Digital game production is where those skills come together for the games side of my life, from Gaming Club to my own prototypes.</p>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="sec-head"><span class="sec-num">07</span><h2>Let's make something bold</h2></div>
+    <p class="sec-sub">A logo, a social media post set, or an event flyer — or a question about any of the systems, robotics, or AI builds on this page — send a message with what you need and when you need it. I reply by message in English, and I speak Spanish too.</p>
+    <div class="grid three">
+      <div class="card"><h3>Email</h3><p style="margin:0"><a href="mailto:brooklyn83456@gmail.com">brooklyn83456@gmail.com</a></p></div>
+      <div class="card"><h3>LinkedIn</h3><p style="margin:0"><a href="https://www.linkedin.com/in/nicky-santos-859883248/" target="_blank" rel="noopener">linkedin.com/in/nicky-santos-859883248</a></p></div>
+      <div class="card"><h3>GitHub</h3><p style="margin:0"><a href="https://github.com/brooklyn83456-commits" target="_blank" rel="noopener">github.com/brooklyn83456-commits</a></p></div>
+      <div class="card"><h3>Instagram</h3><p style="margin:0"><a href="https://www.instagram.com/nicky.s3832" target="_blank" rel="noopener">@nicky.s3832</a></p></div>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap foot-grid">
+    <div>
+      <div class="brand" style="margin-bottom:8px">NOAH KENDYL SANTOS</div>
+      <p class="small" style="margin:0">© 2026 Noah Kendyl Santos · Bronx, New York<br>Software Engineering · AI · Robotics · Cybersecurity · Networking · Computer Science · Game Production · Digital Design</p>
+    </div>
+    <p class="small" style="max-width:420px;margin:0">All projects on this page are labeled as coursework, practice, or concept — exactly as they are. Learning projects were built with AI assistance under my direction, and say so.</p>
+  </div>
+</footer>
+
+</body>
+</html>
